@@ -201,7 +201,7 @@
             <?php flash('register_success'); // Display success message after registration 
             ?>
 
-            <form action="<?php echo URLROOT; ?>/auth/attemptLogin" method="post">
+            <form action="<?php echo URLROOT; ?>/auth/login" method="post">
                 <div class="form-group">
                     <label for="username"><?php echo Language::get('login_label_username'); ?></label>
                     <input type="text" name="username" id="username" value="<?php echo htmlspecialchars($data['username']); ?>" required>
