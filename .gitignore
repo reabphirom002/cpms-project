@@ -1,0 +1,11 @@
+# Ignore Composer vendor folder
+/vendor/
+
+# Ignore Environment variables (Database credentials)
+.env
+
+# Ignore IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
