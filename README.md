@@ -18,7 +18,7 @@
 
 **Cambodian Pagoda Management System (CPMS)** is a full-featured web application built from scratch using a **custom PHP MVC (Model-View-Controller) framework**. It is designed to preserve, manage, and showcase historical and cultural information about pagodas across all 25 provinces and capital of Cambodia, featuring a secure admin dashboard and seamless bilingual support (**Khmer & English**).
 
-![Homepage Screenshot](https://i.imgur.com/L8q3xRk.png)
+![Homepage Screenshot](public/assets/screenshot.png)
 
 ---
 
